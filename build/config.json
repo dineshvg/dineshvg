@@ -10,7 +10,7 @@
     "AI agent tooling tinkerer"
   ],
   "pitch": [
-    "Architecting Germany's official E-Rezept app (2M+ users)",
+    "Architecting mobile apps for digital health",
     "and building tools that let AI agents test mobile apps."
   ],
   "meta": [
@@ -22,7 +22,7 @@
 
   "browser_url": "github.com/dineshvg",
   "build": [
-    {"icon": "android", "title": "Android at national scale", "text": "E-Rezept app & PoPP SDK — Kotlin, Compose, modular"},
+    {"icon": "android", "title": "Android in digital health", "text": "PoPP SDK — Kotlin, Compose, modular"},
     {"icon": "claude", "title": "Tools for AI agents", "text": "An MCP server that lets agents drive & test apps"},
     {"icon": "apple", "title": "Native macOS apps", "text": "Shade — notes, terminal & code, one keystroke away"}
   ],

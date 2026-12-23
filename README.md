@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="svg/hero.svg?v=1" width="100%" alt="Dinesh Gangatharan — Software Architect and Lead Android Developer at gematik, Stuttgart" />
+  <img src="svg/hero.svg?v=2" width="100%" alt="Dinesh Gangatharan — Software Architect and Lead Android Developer at gematik, Stuttgart" />
 </p>
 
 <p align="center">
-  <img src="svg/about-life.svg?v=1" width="100%" alt="What I build: Android at national scale, tools for AI agents, native macOS apps" />
+  <img src="svg/about-life.svg?v=2" width="100%" alt="What I build: Android in digital health, tools for AI agents, native macOS apps" />
 </p>
 
 <p align="center">
@@ -20,7 +20,6 @@
 |---|---|---|
 | [**Shade**](https://github.com/dineshvg/Shade) | Native macOS app that pulls a translucent workspace down from the top of the screen: notes with on-device translation, a terminal for Claude Code / Copilot CLI, and quick code edits. MIT licensed. | Swift · SwiftUI · AppKit |
 | [**Agent Board**](https://github.com/dineshvg/agent-board) | Local coordination hub for coding agents: resource locks, shared tasks and messages over CLI and MCP, with a web console. [Website](https://dineshvg-agent-board.pages.dev/). | Python · SQLite · MCP |
-| [**E-Rezept App**](https://github.com/gematik/E-Rezept-App-Android) | Germany's official e-prescription app (2M+ users). I lead its Android architecture at gematik. | Kotlin · Compose · multi-module Gradle |
 | **MCP server for app testing** | Lets any MCP-compatible AI agent drive and test mobile apps. | Kotlin Multiplatform · MCP |
 | [**dineshvg.github.io**](https://dineshvg.github.io) | My portfolio. | Web |
 

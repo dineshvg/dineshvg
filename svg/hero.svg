@@ -101,7 +101,7 @@
 
 <!-- pitch -->
 <g class="fu" style="animation-delay:1.70s">
-  <text class="d t" x="40" y="246" font-size="15.5" font-weight="500">Architecting Germany&#x27;s official E-Rezept app (2M+ users)</text>
+  <text class="d t" x="40" y="246" font-size="15.5" font-weight="500">Architecting mobile apps for digital health</text>
   <text class="d t" x="40" y="268" font-size="15.5" font-weight="500" fill-opacity=".85">and building tools that let AI agents test mobile apps.</text>
 </g>
 <g class="fu" style="animation-delay:1.90s"><g transform="translate(40 298)"><path d="M6 0a6 6 0 0 0-6 6c0 4.5 6 10 6 10s6-5.5 6-10a6 6 0 0 0-6-6z" fill="none" stroke="#22d3ee" stroke-width="1.6"/><circle cx="6" cy="6" r="2" fill="#22d3ee"/></g><text class="d mu" x="62" y="311" font-size="14" font-weight="500">Stuttgart, DE</text></g><g class="fu" style="animation-delay:2.02s"><g transform="translate(186.8 298)"><rect x="0" y="4" width="14" height="11" rx="2" fill="none" stroke="#a78bfa" stroke-width="1.6"/><path d="M4.5 4V2h5v2" fill="none" stroke="#a78bfa" stroke-width="1.6"/></g><text class="d mu" x="208.8" y="311" font-size="14" font-weight="500">gematik</text></g><g class="fu" style="animation-delay:2.14s"><g transform="translate(288.0 298)"><circle cx="7" cy="6" r="5" fill="none" stroke="#f472b6" stroke-width="1.6"/><path d="M4 10l-1.5 6 4.5-2 4.5 2L10 10" fill="none" stroke="#f472b6" stroke-width="1.6" stroke-linejoin="round"/></g><text class="d mu" x="310.0" y="311" font-size="14" font-weight="500">iSAQB CPSA-F</text></g>

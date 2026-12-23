@@ -630,7 +630,8 @@ def id_dashboard():
   <g class="m" font-size="26" font-weight="700" fill="{TEXT}">{v}</g>
 </g>""")
 
-    top = st.get("top_repos") or []
+    hidden = {n.lower() for n in c.get("hidden_repos", [])}
+    top = [r for r in st.get("top_repos") or [] if r["name"].lower() not in hidden]
     chart = []
     cy0 = 168
     if top:

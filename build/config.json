@@ -21,6 +21,7 @@
   "filename": "DG_dad_mode.raw",
 
   "browser_url": "github.com/dineshvg",
+  "hidden_repos": ["health-plan-app"],
   "build": [
     {"icon": "android", "title": "Android in digital health", "text": "PoPP SDK — Kotlin, Compose, modular"},
     {"icon": "claude", "title": "Tools for AI agents", "text": "An MCP server that lets agents drive & test apps"},

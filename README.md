@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="svg/id-dashboard.svg?v=1" width="100%" alt="ID badge and GitHub stats dashboard" />
+  <img src="svg/id-dashboard.svg?v=2" width="100%" alt="ID badge and GitHub stats dashboard" />
 </p>
 
 ### 🧩 Projects
